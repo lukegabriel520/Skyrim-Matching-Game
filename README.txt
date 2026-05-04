@@ -56,6 +56,22 @@ Settings
   sign out from this screen.
 
 
+SCREENSHOTS
+-----------
+
+Home Screen
+![Home](assets/home.jpg)
+
+Catalogue
+![Catalogue](assets/catalogue.jpg)
+
+Game Screen
+![Game](assets/game.jpg)
+
+Victory Screen
+![Victory](assets/victory.jpg)
+
+
 HOW TO RUN
 ----------
 
@@ -76,25 +92,3 @@ Steps:
 That is it. No extra setup or config files needed beyond what is already
 in the repo.
 
-
-CHORES LEFT TO DO
------------------
-
-- The sound effects and music toggles in Settings do not actually work
-  yet. Flipping them on or off does not change the audio. The toggle
-  state lives only in memory and resets when you leave the screen.
-
-- Login does not check passwords. Right now the app only looks up whether
-  the email exists. Anyone who knows a registered email address can log in
-  with any password at all. This needs to be fixed before the app is shared
-  with real users.
-
-- Firebase is set up in the project but is not connected to anything yet.
-  The plan seems to be to sync scores online at some point, but for now
-  everything stays on the local device.
-
-- There is no shared online leaderboard. Scores are stored per device,
-  so you cannot compare runs with other players.
-
-- There is no way to delete your account or clear your score history from
-  inside the app.
